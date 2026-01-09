@@ -26,15 +26,15 @@ SECOND是一个语义变化检测数据集，它从多个平台和传感器收�
 
 下载数据集后，将每张影像对中的的变化区域和不变区域分别进行裁剪，得到单个的变化/不变区域图像（矩形区域）和变化类别。运行以下脚本实现变化样本与不变样本对的构建：
 ```
-python pre-process/GT_to_patch.py
+python GT_to_patch.py
 ```
 裁剪所有变化区域，得到变化区域样本
 ```
-python pre-process/second_2_unchange_patch.py
+python second_2_unchange_patch.py
 ```
 裁剪不变化区，得到不变化区域样本，样本数量可以指定
 ```
-python pre-process/change_2_unchange_patch.py
+python change_2_unchange_patch.py
 ```
 从变化样本对中随机抽取指定数量的t1时刻裁剪后图像，生成不变的恒等样本、光影扰动样本、几何微移样本及混合扰动样本
 
@@ -46,7 +46,7 @@ python pre-process/change_2_unchange_patch.py
 
 生成变化与不变样本对后，将其分别放入两个文件夹，并运行以下代码生成用于微调的jsonl数据：
 ```
-python pre-process/generate_change_or_not_reason_json.py
+python generate_change_or_not_reason_json.py
 ```
 
 最终生成的jsonl文件中数据示例：
