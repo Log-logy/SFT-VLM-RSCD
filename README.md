@@ -96,4 +96,5 @@ swift sft \
 python qwen3vl_cd_test.py
 ```
 运行结果示例：
+
 <img width="700" height="85" alt="image" src="https://github.com/user-attachments/assets/6df0ce46-f4f0-4054-b2b7-ea14d3c3bc8a" />
